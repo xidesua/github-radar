@@ -1,806 +1,806 @@
 {
- "the-shop/mitnc": {
-  "stars": 24333,
-  "date": "2026-12-25",
-  "delta": 655,
-  "first_seen": "2026-12-20"
+ "yetone/alma": {
+  "stars": 5403,
+  "date": "2026-12-26",
+  "delta": 2673,
+  "first_seen": "2026-12-25"
  },
  "21ar/open-ui": {
-  "stars": 4353,
-  "date": "2026-12-25",
-  "delta": 562,
+  "stars": 4743,
+  "date": "2026-12-26",
+  "delta": 390,
   "first_seen": "2026-12-23"
  },
- "PycKamil/skyfall": {
-  "stars": 2761,
-  "date": "2026-12-25",
-  "delta": 562,
-  "first_seen": "2026-12-24"
- },
- "yetone/alma": {
-  "stars": 2730,
-  "date": "2026-12-25",
+ "fursonek/smooth": {
+  "stars": 3586,
+  "date": "2026-12-26",
   "delta": null,
-  "first_seen": "2026-12-25"
+  "first_seen": "2026-12-26"
  },
  "cvhris144/uncensored-ai-photo-video-generators": {
-  "stars": 2203,
-  "date": "2026-12-25",
-  "delta": null,
+  "stars": 2653,
+  "date": "2026-12-26",
+  "delta": 450,
   "first_seen": "2026-12-25"
- },
- "khanhduytran0/3uFPSync": {
-  "stars": 2168,
-  "date": "2026-12-25",
-  "delta": 60,
-  "first_seen": "2026-12-20"
- },
- "Sudhendra/pretrain-index": {
-  "stars": 1800,
-  "date": "2026-12-25",
-  "delta": 19,
-  "first_seen": "2026-12-21"
  },
  "vunokfertoas/codex-jailbreak": {
-  "stars": 1561,
-  "date": "2026-12-25",
-  "delta": null,
-  "first_seen": "2026-12-25"
- },
- "RitOnchain/opentick": {
-  "stars": 1551,
-  "date": "2026-12-25",
-  "delta": 68,
-  "first_seen": "2026-12-21"
- },
- "xingrui7878-crypto/LokoSpace-AI-Desktop": {
-  "stars": 1282,
-  "date": "2026-12-25",
-  "delta": null,
-  "first_seen": "2026-12-25"
- },
- "whstudio123/ChipCell": {
-  "stars": 1174,
-  "date": "2026-12-25",
-  "delta": 74,
-  "first_seen": "2026-12-22"
- },
- "khang99kl/ai-pentest": {
-  "stars": 1173,
-  "date": "2026-12-25",
-  "delta": null,
+  "stars": 1584,
+  "date": "2026-12-26",
+  "delta": 23,
   "first_seen": "2026-12-25"
  },
  "adaptyteam/paywall-expert": {
-  "stars": 1145,
-  "date": "2026-12-25",
-  "delta": null,
+  "stars": 1205,
+  "date": "2026-12-26",
+  "delta": 60,
+  "first_seen": "2026-12-25"
+ },
+ "whstudio123/ChipCell": {
+  "stars": 1205,
+  "date": "2026-12-26",
+  "delta": 31,
+  "first_seen": "2026-12-22"
+ },
+ "khang99kl/ai-pentest": {
+  "stars": 1194,
+  "date": "2026-12-26",
+  "delta": 21,
   "first_seen": "2026-12-25"
  },
  "qybaihe/skyphone": {
-  "stars": 1108,
-  "date": "2026-12-25",
-  "delta": 96,
+  "stars": 1166,
+  "date": "2026-12-26",
+  "delta": 58,
   "first_seen": "2026-12-23"
  },
- "farmerjiang/Cyber-Museum-Zihan-Meng": {
-  "stars": 1095,
-  "date": "2026-12-25",
-  "delta": null,
-  "first_seen": "2026-12-25"
- },
- "soci-art/3uFPSync-iOS": {
-  "stars": 995,
-  "date": "2026-12-25",
-  "delta": 16,
-  "first_seen": "2026-12-21"
- },
- "LEXUGE/robotic": {
-  "stars": 884,
-  "date": "2026-12-25",
-  "delta": 8,
-  "first_seen": "2026-12-21"
- },
- "taehnkim/webxtract": {
-  "stars": 851,
-  "date": "2026-12-25",
-  "delta": 327,
+ "thom-heinrich/piratecontextprotocol": {
+  "stars": 969,
+  "date": "2026-12-26",
+  "delta": 167,
   "first_seen": "2026-12-24"
+ },
+ "Symbolia-Assurance/hybrid-cls-v2": {
+  "stars": 958,
+  "date": "2026-12-26",
+  "delta": null,
+  "first_seen": "2026-12-26"
  },
  "Sujalx77/Rustyrar": {
-  "stars": 850,
-  "date": "2026-12-25",
-  "delta": 273,
+  "stars": 944,
+  "date": "2026-12-26",
+  "delta": 94,
   "first_seen": "2026-12-24"
  },
- "BreadJS/elnino": {
-  "stars": 849,
-  "date": "2026-12-25",
-  "delta": 357,
+ "taehnkim/webxtract": {
+  "stars": 940,
+  "date": "2026-12-26",
+  "delta": 89,
   "first_seen": "2026-12-24"
  },
- "thom-heinrich/piratecontextprotocol": {
-  "stars": 802,
-  "date": "2026-12-25",
-  "delta": 218,
-  "first_seen": "2026-12-24"
- },
- "erfanzar/inferrax": {
-  "stars": 731,
-  "date": "2026-12-25",
+ "pingdotgg/t3os": {
+  "stars": 900,
+  "date": "2026-12-26",
   "delta": null,
-  "first_seen": "2026-12-25"
+  "first_seen": "2026-12-26"
+ },
+ "LEXUGE/robotic": {
+  "stars": 888,
+  "date": "2026-12-26",
+  "delta": 4,
+  "first_seen": "2026-12-21"
+ },
+ "anomalyco/bloodshot": {
+  "stars": 856,
+  "date": "2026-12-26",
+  "delta": null,
+  "first_seen": "2026-12-26"
  },
  "binkljinokef/dsh-purge": {
-  "stars": 723,
-  "date": "2026-12-25",
+  "stars": 818,
+  "date": "2026-12-26",
+  "delta": 95,
+  "first_seen": "2026-12-25"
+ },
+ "erfanzar/inferrax": {
+  "stars": 806,
+  "date": "2026-12-26",
+  "delta": 75,
+  "first_seen": "2026-12-25"
+ },
+ "ConnorAILaurent/PawMuse": {
+  "stars": 801,
+  "date": "2026-12-26",
   "delta": null,
+  "first_seen": "2026-12-26"
+ },
+ "cihataykas/talktofit-3d-exercises": {
+  "stars": 780,
+  "date": "2026-12-26",
+  "delta": null,
+  "first_seen": "2026-12-26"
+ },
+ "imetn/homelab-os": {
+  "stars": 712,
+  "date": "2026-12-26",
+  "delta": 107,
+  "first_seen": "2026-12-25"
+ },
+ "context-dot-dev/blood-browser": {
+  "stars": 684,
+  "date": "2026-12-26",
+  "delta": null,
+  "first_seen": "2026-12-26"
+ },
+ "zeeekh35k/deepseek-pojia": {
+  "stars": 669,
+  "date": "2026-12-26",
+  "delta": 117,
   "first_seen": "2026-12-25"
  },
  "Reukix/Reloc2": {
-  "stars": 613,
-  "date": "2026-12-25",
-  "delta": null,
-  "first_seen": "2026-12-25"
- },
- "imetn/homelab-os": {
-  "stars": 605,
-  "date": "2026-12-25",
-  "delta": null,
+  "stars": 662,
+  "date": "2026-12-26",
+  "delta": 49,
   "first_seen": "2026-12-25"
  },
  "context-dot-dev/slopsans": {
-  "stars": 598,
-  "date": "2026-12-25",
-  "delta": 104,
-  "first_seen": "2026-12-24"
- },
- "cicinauramaya/NemesIIS-Mitigation": {
-  "stars": 589,
-  "date": "2026-12-25",
-  "delta": 31,
+  "stars": 654,
+  "date": "2026-12-26",
+  "delta": 56,
   "first_seen": "2026-12-24"
  },
  "madriztra/Madify": {
-  "stars": 576,
-  "date": "2026-12-25",
-  "delta": 56,
+  "stars": 647,
+  "date": "2026-12-26",
+  "delta": 71,
   "first_seen": "2026-12-24"
  },
- "zeeekh35k/deepseek-pojia": {
-  "stars": 552,
-  "date": "2026-12-25",
+ "graphviceroymodify/Lossless-Scaling-Desktop": {
+  "stars": 626,
+  "date": "2026-12-26",
   "delta": null,
-  "first_seen": "2026-12-25"
+  "first_seen": "2026-12-26"
  },
- "houlong-xiong/Harmonic-Reasoning": {
-  "stars": 548,
-  "date": "2026-12-25",
-  "delta": 1,
+ "cicinauramaya/NemesIIS-Mitigation": {
+  "stars": 618,
+  "date": "2026-12-26",
+  "delta": 29,
   "first_seen": "2026-12-24"
+ },
+ "zidhuship/silvex": {
+  "stars": 593,
+  "date": "2026-12-26",
+  "delta": null,
+  "first_seen": "2026-12-26"
+ },
+ "Abomination81/magic-scraper": {
+  "stars": 557,
+  "date": "2026-12-26",
+  "delta": null,
+  "first_seen": "2026-12-26"
  },
  "affaan-m/ECC": {
-  "stars": 328330,
-  "date": "2026-12-25",
-  "delta": 740,
+  "stars": 329123,
+  "date": "2026-12-26",
+  "delta": 793,
   "first_seen": "2026-11-15"
  },
  "deepseek-ai/deepseek-harness": {
-  "stars": 299996,
-  "date": "2026-12-25",
-  "delta": 495,
+  "stars": 300444,
+  "date": "2026-12-26",
+  "delta": 448,
   "first_seen": "2026-11-15"
  },
  "NousResearch/hermes-agent": {
-  "stars": 276055,
-  "date": "2026-12-25",
-  "delta": 232,
+  "stars": 276292,
+  "date": "2026-12-26",
+  "delta": 237,
   "first_seen": "2026-11-15"
  },
  "firecrawl/firecrawl": {
-  "stars": 223821,
-  "date": "2026-12-25",
-  "delta": 283,
+  "stars": 224076,
+  "date": "2026-12-26",
+  "delta": 255,
   "first_seen": "2026-11-15"
  },
  "DietrichGebert/ponytail": {
-  "stars": 219435,
-  "date": "2026-12-25",
-  "delta": 444,
+  "stars": 219818,
+  "date": "2026-12-26",
+  "delta": 383,
   "first_seen": "2026-11-15"
  },
  "stablyai/orca": {
-  "stars": 211842,
-  "date": "2026-12-25",
-  "delta": 2972,
+  "stars": 213912,
+  "date": "2026-12-26",
+  "delta": 2070,
   "first_seen": "2026-11-15"
  },
  "Significant-Gravitas/AutoGPT": {
-  "stars": 188718,
-  "date": "2026-12-25",
-  "delta": 15,
-  "first_seen": "2026-11-15"
- },
- "Graphify-Labs/graphify": {
-  "stars": 164742,
-  "date": "2026-12-25",
-  "delta": 294,
-  "first_seen": "2026-11-15"
- },
- "langchain-ai/langchain": {
-  "stars": 151171,
-  "date": "2026-12-25",
-  "delta": 36,
-  "first_seen": "2026-11-15"
- },
- "garrytan/gstack": {
-  "stars": 145708,
-  "date": "2026-12-25",
-  "delta": 122,
-  "first_seen": "2026-12-02"
- },
- "Leonxlnx/taste-skill": {
-  "stars": 133354,
-  "date": "2026-12-25",
-  "delta": 315,
-  "first_seen": "2026-11-15"
- },
- "browser-use/browser-use": {
-  "stars": 124303,
-  "date": "2026-12-25",
-  "delta": 68,
-  "first_seen": "2026-11-15"
- },
- "paperclipai/paperclip": {
-  "stars": 124232,
-  "date": "2026-12-25",
-  "delta": 214,
-  "first_seen": "2026-11-15"
- },
- "thedotmack/claude-mem": {
-  "stars": 124078,
-  "date": "2026-12-25",
-  "delta": 84,
-  "first_seen": "2026-11-15"
- },
- "tt-a1i/archify": {
-  "stars": 113962,
-  "date": "2026-12-25",
-  "delta": 199,
-  "first_seen": "2026-11-15"
- },
- "heygen-com/hyperframes": {
-  "stars": 113532,
-  "date": "2026-12-25",
-  "delta": 486,
-  "first_seen": "2026-11-15"
- },
- "google-gemini/gemini-cli": {
-  "stars": 110243,
-  "date": "2026-12-25",
-  "delta": 23,
-  "first_seen": "2026-11-15"
- },
- "Ebony-Vinyl/dsh-our-free-model": {
-  "stars": 101660,
-  "date": "2026-12-25",
-  "delta": 296,
-  "first_seen": "2026-11-15"
- },
- "cheaper-inference/OmniRoute": {
-  "stars": 96214,
-  "date": "2026-12-25",
-  "delta": 243,
-  "first_seen": "2026-11-15"
- },
- "infiniflow/ragflow": {
-  "stars": 95875,
-  "date": "2026-12-25",
-  "delta": 33,
-  "first_seen": "2026-11-15"
- },
- "unclecode/crawl4ai": {
-  "stars": 89396,
-  "date": "2026-12-25",
-  "delta": 31,
-  "first_seen": "2026-11-15"
- },
- "bytedance/deer-flow": {
-  "stars": 86773,
-  "date": "2026-12-25",
-  "delta": 24,
-  "first_seen": "2026-11-15"
- },
- "ruvnet/ruflo": {
-  "stars": 85160,
-  "date": "2026-12-25",
-  "delta": 74,
-  "first_seen": "2026-11-15"
- },
- "rohitg00/ai-engineering-from-scratch": {
-  "stars": 84088,
-  "date": "2026-12-25",
-  "delta": 66,
-  "first_seen": "2026-11-15"
- },
- "microsoft/ai-agents-for-beginners": {
-  "stars": 84062,
-  "date": "2026-12-25",
-  "delta": 56,
-  "first_seen": "2026-11-15"
- },
- "ComposioHQ/awesome-claude-skills": {
-  "stars": 82210,
-  "date": "2026-12-25",
-  "delta": 53,
-  "first_seen": "2026-11-15"
- },
- "dair-ai/Prompt-Engineering-Guide": {
-  "stars": 81007,
-  "date": "2026-12-25",
-  "delta": 17,
-  "first_seen": "2026-11-15"
- },
- "ai-job-search-dev/ai-job-search": {
-  "stars": 77064,
-  "date": "2026-12-25",
-  "delta": 78,
-  "first_seen": "2026-11-15"
- },
- "shanraisshan/claude-code-best-practice": {
-  "stars": 75751,
-  "date": "2026-12-25",
-  "delta": 229,
-  "first_seen": "2026-12-23"
- },
- "asgeirtj/system_prompts_leaks": {
-  "stars": 75258,
-  "date": "2026-12-25",
-  "delta": null,
-  "first_seen": "2026-12-25"
- },
- "ollama/ollama": {
-  "stars": 191328,
-  "date": "2026-12-25",
-  "delta": 91,
-  "first_seen": "2026-11-15"
- },
- "f/prompts.chat": {
-  "stars": 181358,
-  "date": "2026-12-25",
-  "delta": 623,
-  "first_seen": "2026-11-15"
- },
- "huggingface/transformers": {
-  "stars": 170261,
-  "date": "2026-12-25",
-  "delta": 78,
-  "first_seen": "2026-11-15"
- },
- "langgenius/dify": {
-  "stars": 163693,
-  "date": "2026-12-25",
-  "delta": 74,
-  "first_seen": "2026-11-15"
- },
- "open-webui/open-webui": {
-  "stars": 162008,
-  "date": "2026-12-25",
-  "delta": 109,
-  "first_seen": "2026-11-15"
- },
- "harry0703/MoneyPrinterTurbo": {
-  "stars": 150754,
-  "date": "2026-12-25",
-  "delta": 170,
-  "first_seen": "2026-11-15"
- },
- "JuliusBrussee/caveman": {
-  "stars": 128644,
-  "date": "2026-12-25",
-  "delta": 149,
-  "first_seen": "2026-11-15"
- },
- "TauricResearch/TradingAgents": {
-  "stars": 127298,
-  "date": "2026-12-25",
-  "delta": 91,
-  "first_seen": "2026-11-15"
- },
- "rasbt/LLMs-from-scratch": {
-  "stars": 110489,
-  "date": "2026-12-25",
-  "delta": 50,
-  "first_seen": "2026-11-15"
- },
- "vllm-project/vllm": {
-  "stars": 99557,
-  "date": "2026-12-25",
-  "delta": 89,
-  "first_seen": "2026-11-15"
- },
- "OpenHands/OpenHands": {
-  "stars": 96316,
-  "date": "2026-12-25",
-  "delta": 78,
-  "first_seen": "2026-11-15"
- },
- "rtk-ai/rtk": {
-  "stars": 91088,
-  "date": "2026-12-25",
-  "delta": 108,
-  "first_seen": "2026-11-15"
- },
- "datawhalechina/hello-agents": {
-  "stars": 90954,
-  "date": "2026-12-25",
-  "delta": 121,
-  "first_seen": "2026-11-15"
- },
- "mlabonne/llm-course": {
-  "stars": 85950,
-  "date": "2026-12-25",
-  "delta": 17,
-  "first_seen": "2026-11-15"
- },
- "unslothai/unsloth": {
-  "stars": 85145,
-  "date": "2026-12-25",
-  "delta": 75,
-  "first_seen": "2026-12-06"
- },
- "blader/humanizer": {
-  "stars": 84277,
-  "date": "2026-12-25",
-  "delta": 299,
-  "first_seen": "2026-12-20"
- },
- "n8n-io/n8n": {
-  "stars": 215459,
-  "date": "2026-12-25",
-  "delta": 209,
-  "first_seen": "2026-11-15"
- },
- "D4Vinci/Scrapling": {
-  "stars": 110504,
-  "date": "2026-12-25",
-  "delta": 83,
-  "first_seen": "2026-11-15"
- },
- "koala73/worldmonitor": {
-  "stars": 96162,
-  "date": "2026-12-25",
-  "delta": 46,
-  "first_seen": "2026-11-15"
- },
- "mvanhorn/last30days-skill": {
-  "stars": 87435,
-  "date": "2026-12-25",
-  "delta": 255,
-  "first_seen": "2026-12-20"
- },
- "upstash/context7": {
-  "stars": 66928,
-  "date": "2026-12-25",
-  "delta": 38,
-  "first_seen": "2026-11-15"
- },
- "sansan0/TrendRadar": {
-  "stars": 64775,
-  "date": "2026-12-25",
-  "delta": 43,
-  "first_seen": "2026-11-15"
- },
- "ChromeDevTools/chrome-devtools-mcp": {
-  "stars": 64660,
-  "date": "2026-12-25",
-  "delta": 280,
-  "first_seen": "2026-11-15"
- },
- "DeusData/codebase-memory-mcp": {
-  "stars": 50364,
-  "date": "2026-12-25",
-  "delta": 37,
-  "first_seen": "2026-11-15"
- },
- "reactive-resume/reactive-resume": {
-  "stars": 46945,
-  "date": "2026-12-25",
-  "delta": 88,
-  "first_seen": "2026-11-15"
- },
- "mksglu/context-mode": {
-  "stars": 44380,
-  "date": "2026-12-25",
-  "delta": 178,
-  "first_seen": "2026-11-15"
- },
- "bytedance/UI-TARS-desktop": {
-  "stars": 39603,
-  "date": "2026-12-25",
-  "delta": 2,
-  "first_seen": "2026-11-15"
- },
- "DayuanJiang/next-ai-draw-io": {
-  "stars": 37701,
-  "date": "2026-12-25",
+  "stars": 188730,
+  "date": "2026-12-26",
   "delta": 12,
   "first_seen": "2026-11-15"
  },
- "github/github-mcp-server": {
-  "stars": 35533,
-  "date": "2026-12-25",
-  "delta": 24,
+ "Graphify-Labs/graphify": {
+  "stars": 165035,
+  "date": "2026-12-26",
+  "delta": 293,
   "first_seen": "2026-11-15"
  },
- "oraios/serena": {
-  "stars": 32515,
-  "date": "2026-12-25",
-  "delta": 30,
+ "langchain-ai/langchain": {
+  "stars": 151197,
+  "date": "2026-12-26",
+  "delta": 26,
   "first_seen": "2026-11-15"
  },
- "assafelovic/gpt-researcher": {
-  "stars": 31325,
-  "date": "2026-12-25",
-  "delta": 14,
+ "garrytan/gstack": {
+  "stars": 145834,
+  "date": "2026-12-26",
+  "delta": 126,
+  "first_seen": "2026-12-02"
+ },
+ "Leonxlnx/taste-skill": {
+  "stars": 133667,
+  "date": "2026-12-26",
+  "delta": 313,
   "first_seen": "2026-11-15"
  },
- "yikart/AiToEarn": {
-  "stars": 31078,
-  "date": "2026-12-25",
-  "delta": 77,
+ "paperclipai/paperclip": {
+  "stars": 124435,
+  "date": "2026-12-26",
+  "delta": 203,
   "first_seen": "2026-11-15"
  },
- "xerj-org/xerj": {
-  "stars": 27992,
-  "date": "2026-12-25",
-  "delta": 4,
+ "browser-use/browser-use": {
+  "stars": 124374,
+  "date": "2026-12-26",
+  "delta": 71,
   "first_seen": "2026-11-15"
  },
- "pascalorg/editor": {
-  "stars": 26855,
-  "date": "2026-12-25",
-  "delta": 37,
+ "thedotmack/claude-mem": {
+  "stars": 124170,
+  "date": "2026-12-26",
+  "delta": 92,
   "first_seen": "2026-11-15"
  },
- "activepieces/activepieces": {
-  "stars": 26294,
-  "date": "2026-12-25",
+ "tt-a1i/archify": {
+  "stars": 114164,
+  "date": "2026-12-26",
+  "delta": 202,
+  "first_seen": "2026-11-15"
+ },
+ "heygen-com/hyperframes": {
+  "stars": 113990,
+  "date": "2026-12-26",
+  "delta": 458,
+  "first_seen": "2026-11-15"
+ },
+ "google-gemini/gemini-cli": {
+  "stars": 110274,
+  "date": "2026-12-26",
+  "delta": 31,
+  "first_seen": "2026-11-15"
+ },
+ "Ebony-Vinyl/dsh-our-free-model": {
+  "stars": 101943,
+  "date": "2026-12-26",
+  "delta": 283,
+  "first_seen": "2026-11-15"
+ },
+ "cheaper-inference/OmniRoute": {
+  "stars": 96505,
+  "date": "2026-12-26",
+  "delta": 291,
+  "first_seen": "2026-11-15"
+ },
+ "infiniflow/ragflow": {
+  "stars": 95906,
+  "date": "2026-12-26",
+  "delta": 31,
+  "first_seen": "2026-11-15"
+ },
+ "unclecode/crawl4ai": {
+  "stars": 89438,
+  "date": "2026-12-26",
+  "delta": 42,
+  "first_seen": "2026-11-15"
+ },
+ "bytedance/deer-flow": {
+  "stars": 86794,
+  "date": "2026-12-26",
   "delta": 21,
   "first_seen": "2026-11-15"
  },
- "modelcontextprotocol/python-sdk": {
-  "stars": 25247,
-  "date": "2026-12-25",
-  "delta": 9,
+ "ruvnet/ruflo": {
+  "stars": 85262,
+  "date": "2026-12-26",
+  "delta": 102,
   "first_seen": "2026-11-15"
  },
- "zhouxiaoka/autoclip": {
-  "stars": 25012,
-  "date": "2026-12-25",
-  "delta": 56,
-  "first_seen": "2026-11-28"
- },
- "1Panel-dev/MaxKB": {
-  "stars": 23749,
-  "date": "2026-12-25",
-  "delta": 9,
+ "rohitg00/ai-engineering-from-scratch": {
+  "stars": 84246,
+  "date": "2026-12-26",
+  "delta": 158,
   "first_seen": "2026-11-15"
  },
- "czlonkowski/n8n-mcp": {
-  "stars": 23453,
-  "date": "2026-12-25",
-  "delta": 1,
+ "microsoft/ai-agents-for-beginners": {
+  "stars": 84130,
+  "date": "2026-12-26",
+  "delta": 68,
   "first_seen": "2026-11-15"
  },
- "apify/apify-mcp-server": {
-  "stars": 22402,
-  "date": "2026-12-25",
-  "delta": 146,
-  "first_seen": "2026-11-22"
- },
- "Evil0ctal/Douyin_TikTok_Download_API": {
-  "stars": 22155,
-  "date": "2026-12-25",
-  "delta": 25,
+ "ComposioHQ/awesome-claude-skills": {
+  "stars": 82255,
+  "date": "2026-12-26",
+  "delta": 45,
   "first_seen": "2026-11-15"
  },
- "modelscope/FunASR": {
-  "stars": 21396,
-  "date": "2026-12-25",
-  "delta": 10,
+ "dair-ai/Prompt-Engineering-Guide": {
+  "stars": 81019,
+  "date": "2026-12-26",
+  "delta": 12,
   "first_seen": "2026-11-15"
  },
- "wanshuiyin/Auto-claude-code-research-in-sleep": {
-  "stars": 21307,
-  "date": "2026-12-25",
-  "delta": 39,
+ "ai-job-search-dev/ai-job-search": {
+  "stars": 77129,
+  "date": "2026-12-26",
+  "delta": 65,
   "first_seen": "2026-11-15"
  },
- "rocketride-org/rocketride-server": {
-  "stars": 19802,
-  "date": "2026-12-25",
-  "delta": -2,
-  "first_seen": "2026-11-21"
+ "shanraisshan/claude-code-best-practice": {
+  "stars": 75959,
+  "date": "2026-12-26",
+  "delta": 208,
+  "first_seen": "2026-12-23"
  },
- "sindresorhus/awesome": {
-  "stars": 558150,
-  "date": "2026-12-25",
-  "delta": 553,
+ "asgeirtj/system_prompts_leaks": {
+  "stars": 75326,
+  "date": "2026-12-26",
+  "delta": 68,
+  "first_seen": "2026-12-25"
+ },
+ "ollama/ollama": {
+  "stars": 191433,
+  "date": "2026-12-26",
+  "delta": 105,
   "first_seen": "2026-11-15"
  },
- "awesome-selfhosted/awesome-selfhosted": {
-  "stars": 349583,
-  "date": "2026-12-25",
-  "delta": 322,
+ "f/prompts.chat": {
+  "stars": 181548,
+  "date": "2026-12-26",
+  "delta": 190,
   "first_seen": "2026-11-15"
  },
- "vinta/awesome-python": {
-  "stars": 342265,
-  "date": "2026-12-25",
-  "delta": 216,
+ "huggingface/transformers": {
+  "stars": 170310,
+  "date": "2026-12-26",
+  "delta": 49,
   "first_seen": "2026-11-15"
  },
- "trimstray/the-book-of-secret-knowledge": {
-  "stars": 268659,
-  "date": "2026-12-25",
-  "delta": 274,
-  "first_seen": "2026-11-15"
- },
- "avelino/awesome-go": {
-  "stars": 201666,
-  "date": "2026-12-25",
-  "delta": 209,
-  "first_seen": "2026-11-15"
- },
- "521xueweihan/HelloGitHub": {
-  "stars": 197986,
-  "date": "2026-12-25",
-  "delta": 358,
-  "first_seen": "2026-11-15"
- },
- "Hack-with-Github/Awesome-Hacking": {
-  "stars": 129102,
-  "date": "2026-12-25",
-  "delta": 107,
-  "first_seen": "2026-11-15"
- },
- "jaywcjlove/awesome-mac": {
-  "stars": 121689,
-  "date": "2026-12-25",
-  "delta": 72,
-  "first_seen": "2026-11-15"
- },
- "papers-we-love/papers-we-love": {
-  "stars": 112703,
-  "date": "2026-12-25",
-  "delta": 35,
-  "first_seen": "2026-11-15"
- },
- "MunGell/awesome-for-beginners": {
-  "stars": 92834,
-  "date": "2026-12-25",
+ "langgenius/dify": {
+  "stars": 163725,
+  "date": "2026-12-26",
   "delta": 32,
   "first_seen": "2026-11-15"
  },
- "DopplerHQ/awesome-interview-questions": {
-  "stars": 86175,
-  "date": "2026-12-25",
+ "open-webui/open-webui": {
+  "stars": 162103,
+  "date": "2026-12-26",
+  "delta": 95,
+  "first_seen": "2026-11-15"
+ },
+ "harry0703/MoneyPrinterTurbo": {
+  "stars": 150869,
+  "date": "2026-12-26",
+  "delta": 115,
+  "first_seen": "2026-11-15"
+ },
+ "JuliusBrussee/caveman": {
+  "stars": 128787,
+  "date": "2026-12-26",
+  "delta": 143,
+  "first_seen": "2026-11-15"
+ },
+ "TauricResearch/TradingAgents": {
+  "stars": 127388,
+  "date": "2026-12-26",
+  "delta": 90,
+  "first_seen": "2026-11-15"
+ },
+ "rasbt/LLMs-from-scratch": {
+  "stars": 110527,
+  "date": "2026-12-26",
+  "delta": 38,
+  "first_seen": "2026-11-15"
+ },
+ "vllm-project/vllm": {
+  "stars": 99617,
+  "date": "2026-12-26",
+  "delta": 60,
+  "first_seen": "2026-11-15"
+ },
+ "OpenHands/OpenHands": {
+  "stars": 96393,
+  "date": "2026-12-26",
+  "delta": 77,
+  "first_seen": "2026-11-15"
+ },
+ "rtk-ai/rtk": {
+  "stars": 91188,
+  "date": "2026-12-26",
+  "delta": 100,
+  "first_seen": "2026-11-15"
+ },
+ "datawhalechina/hello-agents": {
+  "stars": 91032,
+  "date": "2026-12-26",
+  "delta": 78,
+  "first_seen": "2026-11-15"
+ },
+ "mlabonne/llm-course": {
+  "stars": 85972,
+  "date": "2026-12-26",
+  "delta": 22,
+  "first_seen": "2026-11-15"
+ },
+ "unslothai/unsloth": {
+  "stars": 85253,
+  "date": "2026-12-26",
+  "delta": 108,
+  "first_seen": "2026-12-06"
+ },
+ "blader/humanizer": {
+  "stars": 84494,
+  "date": "2026-12-26",
+  "delta": 217,
+  "first_seen": "2026-12-20"
+ },
+ "n8n-io/n8n": {
+  "stars": 215571,
+  "date": "2026-12-26",
+  "delta": 112,
+  "first_seen": "2026-11-15"
+ },
+ "D4Vinci/Scrapling": {
+  "stars": 110593,
+  "date": "2026-12-26",
+  "delta": 89,
+  "first_seen": "2026-11-15"
+ },
+ "koala73/worldmonitor": {
+  "stars": 96211,
+  "date": "2026-12-26",
+  "delta": 49,
+  "first_seen": "2026-11-15"
+ },
+ "mvanhorn/last30days-skill": {
+  "stars": 87674,
+  "date": "2026-12-26",
+  "delta": 239,
+  "first_seen": "2026-12-20"
+ },
+ "upstash/context7": {
+  "stars": 66971,
+  "date": "2026-12-26",
+  "delta": 43,
+  "first_seen": "2026-11-15"
+ },
+ "sansan0/TrendRadar": {
+  "stars": 64804,
+  "date": "2026-12-26",
+  "delta": 29,
+  "first_seen": "2026-11-15"
+ },
+ "ChromeDevTools/chrome-devtools-mcp": {
+  "stars": 64749,
+  "date": "2026-12-26",
+  "delta": 89,
+  "first_seen": "2026-11-15"
+ },
+ "DeusData/codebase-memory-mcp": {
+  "stars": 50383,
+  "date": "2026-12-26",
+  "delta": 19,
+  "first_seen": "2026-11-15"
+ },
+ "reactive-resume/reactive-resume": {
+  "stars": 46969,
+  "date": "2026-12-26",
+  "delta": 24,
+  "first_seen": "2026-11-15"
+ },
+ "mksglu/context-mode": {
+  "stars": 44533,
+  "date": "2026-12-26",
+  "delta": 153,
+  "first_seen": "2026-11-15"
+ },
+ "bytedance/UI-TARS-desktop": {
+  "stars": 39601,
+  "date": "2026-12-26",
+  "delta": -2,
+  "first_seen": "2026-11-15"
+ },
+ "DayuanJiang/next-ai-draw-io": {
+  "stars": 37717,
+  "date": "2026-12-26",
   "delta": 16,
   "first_seen": "2026-11-15"
  },
+ "github/github-mcp-server": {
+  "stars": 35551,
+  "date": "2026-12-26",
+  "delta": 18,
+  "first_seen": "2026-11-15"
+ },
+ "oraios/serena": {
+  "stars": 32535,
+  "date": "2026-12-26",
+  "delta": 20,
+  "first_seen": "2026-11-15"
+ },
+ "assafelovic/gpt-researcher": {
+  "stars": 31342,
+  "date": "2026-12-26",
+  "delta": 17,
+  "first_seen": "2026-11-15"
+ },
+ "yikart/AiToEarn": {
+  "stars": 31148,
+  "date": "2026-12-26",
+  "delta": 70,
+  "first_seen": "2026-11-15"
+ },
+ "xerj-org/xerj": {
+  "stars": 28001,
+  "date": "2026-12-26",
+  "delta": 9,
+  "first_seen": "2026-11-15"
+ },
+ "pascalorg/editor": {
+  "stars": 26888,
+  "date": "2026-12-26",
+  "delta": 33,
+  "first_seen": "2026-11-15"
+ },
+ "activepieces/activepieces": {
+  "stars": 26313,
+  "date": "2026-12-26",
+  "delta": 19,
+  "first_seen": "2026-11-15"
+ },
+ "modelcontextprotocol/python-sdk": {
+  "stars": 25258,
+  "date": "2026-12-26",
+  "delta": 11,
+  "first_seen": "2026-11-15"
+ },
+ "zhouxiaoka/autoclip": {
+  "stars": 25090,
+  "date": "2026-12-26",
+  "delta": 78,
+  "first_seen": "2026-11-28"
+ },
+ "1Panel-dev/MaxKB": {
+  "stars": 23756,
+  "date": "2026-12-26",
+  "delta": 7,
+  "first_seen": "2026-11-15"
+ },
+ "czlonkowski/n8n-mcp": {
+  "stars": 23456,
+  "date": "2026-12-26",
+  "delta": 3,
+  "first_seen": "2026-11-15"
+ },
+ "apify/apify-mcp-server": {
+  "stars": 22533,
+  "date": "2026-12-26",
+  "delta": 131,
+  "first_seen": "2026-11-22"
+ },
+ "Evil0ctal/Douyin_TikTok_Download_API": {
+  "stars": 22173,
+  "date": "2026-12-26",
+  "delta": 18,
+  "first_seen": "2026-11-15"
+ },
+ "modelscope/FunASR": {
+  "stars": 21457,
+  "date": "2026-12-26",
+  "delta": 61,
+  "first_seen": "2026-11-15"
+ },
+ "wanshuiyin/Auto-claude-code-research-in-sleep": {
+  "stars": 21337,
+  "date": "2026-12-26",
+  "delta": 30,
+  "first_seen": "2026-11-15"
+ },
+ "rocketride-org/rocketride-server": {
+  "stars": 19799,
+  "date": "2026-12-26",
+  "delta": -3,
+  "first_seen": "2026-11-21"
+ },
+ "sindresorhus/awesome": {
+  "stars": 558623,
+  "date": "2026-12-26",
+  "delta": 473,
+  "first_seen": "2026-11-15"
+ },
+ "awesome-selfhosted/awesome-selfhosted": {
+  "stars": 349885,
+  "date": "2026-12-26",
+  "delta": 302,
+  "first_seen": "2026-11-15"
+ },
+ "vinta/awesome-python": {
+  "stars": 342479,
+  "date": "2026-12-26",
+  "delta": 214,
+  "first_seen": "2026-11-15"
+ },
+ "trimstray/the-book-of-secret-knowledge": {
+  "stars": 268911,
+  "date": "2026-12-26",
+  "delta": 252,
+  "first_seen": "2026-11-15"
+ },
+ "avelino/awesome-go": {
+  "stars": 201887,
+  "date": "2026-12-26",
+  "delta": 221,
+  "first_seen": "2026-11-15"
+ },
+ "521xueweihan/HelloGitHub": {
+  "stars": 198266,
+  "date": "2026-12-26",
+  "delta": 280,
+  "first_seen": "2026-11-15"
+ },
+ "Hack-with-Github/Awesome-Hacking": {
+  "stars": 129177,
+  "date": "2026-12-26",
+  "delta": 75,
+  "first_seen": "2026-11-15"
+ },
+ "jaywcjlove/awesome-mac": {
+  "stars": 121755,
+  "date": "2026-12-26",
+  "delta": 66,
+  "first_seen": "2026-11-15"
+ },
+ "papers-we-love/papers-we-love": {
+  "stars": 112734,
+  "date": "2026-12-26",
+  "delta": 31,
+  "first_seen": "2026-11-15"
+ },
+ "MunGell/awesome-for-beginners": {
+  "stars": 92861,
+  "date": "2026-12-26",
+  "delta": 27,
+  "first_seen": "2026-11-15"
+ },
+ "DopplerHQ/awesome-interview-questions": {
+  "stars": 86193,
+  "date": "2026-12-26",
+  "delta": 18,
+  "first_seen": "2026-11-15"
+ },
  "binhnguyennus/awesome-scalability": {
-  "stars": 76780,
-  "date": "2026-12-25",
-  "delta": 28,
+  "stars": 76802,
+  "date": "2026-12-26",
+  "delta": 22,
   "first_seen": "2026-11-15"
  },
  "enaqx/awesome-react": {
-  "stars": 75685,
-  "date": "2026-12-25",
+  "stars": 75689,
+  "date": "2026-12-26",
   "delta": 4,
   "first_seen": "2026-11-15"
  },
  "fffaraz/awesome-cpp": {
-  "stars": 75079,
-  "date": "2026-12-25",
-  "delta": 14,
-  "first_seen": "2026-11-15"
- },
- "prakhar1989/awesome-courses": {
-  "stars": 73888,
-  "date": "2026-12-25",
-  "delta": 17,
-  "first_seen": "2026-11-15"
- },
- "sindresorhus/awesome-nodejs": {
-  "stars": 67932,
-  "date": "2026-12-25",
-  "delta": 12,
-  "first_seen": "2026-11-15"
- },
- "Solido/awesome-flutter": {
-  "stars": 62320,
-  "date": "2026-12-25",
-  "delta": 14,
-  "first_seen": "2026-11-15"
- },
- "rust-unofficial/awesome-rust": {
-  "stars": 61871,
-  "date": "2026-12-25",
-  "delta": 38,
-  "first_seen": "2026-11-15"
- },
- "tiimgreen/github-cheat-sheet": {
-  "stars": 61183,
-  "date": "2026-12-25",
-  "delta": 14,
-  "first_seen": "2026-11-15"
- },
- "hesreallyhim/awesome-claude-code": {
-  "stars": 60707,
-  "date": "2026-12-25",
-  "delta": 65,
-  "first_seen": "2026-11-15"
- },
- "wasabeef/awesome-android-ui": {
-  "stars": 59122,
-  "date": "2026-12-25",
-  "delta": 18,
-  "first_seen": "2026-11-15"
- },
- "lukasz-madon/awesome-remote-job": {
-  "stars": 56633,
-  "date": "2026-12-25",
-  "delta": 45,
-  "first_seen": "2026-11-15"
- },
- "VoltAgent/awesome-openclaw-skills": {
-  "stars": 54436,
-  "date": "2026-12-25",
-  "delta": 15,
-  "first_seen": "2026-11-15"
- },
- "vsouza/awesome-ios": {
-  "stars": 54421,
-  "date": "2026-12-25",
-  "delta": 14,
-  "first_seen": "2026-11-15"
- },
- "dkhamsing/open-source-ios-apps": {
-  "stars": 54063,
-  "date": "2026-12-25",
-  "delta": 16,
-  "first_seen": "2026-11-15"
- },
- "serhii-londar/open-source-mac-os-apps": {
-  "stars": 52523,
-  "date": "2026-12-25",
-  "delta": 12,
-  "first_seen": "2026-11-15"
- },
- "DovAmir/awesome-design-patterns": {
-  "stars": 50279,
-  "date": "2026-12-25",
-  "delta": 35,
-  "first_seen": "2026-11-15"
- },
- "akullpp/awesome-java": {
-  "stars": 49862,
-  "date": "2026-12-25",
+  "stars": 75092,
+  "date": "2026-12-26",
   "delta": 13,
   "first_seen": "2026-11-15"
  },
- "brillout/awesome-react-components": {
-  "stars": 49154,
-  "date": "2026-12-25",
+ "prakhar1989/awesome-courses": {
+  "stars": 73911,
+  "date": "2026-12-26",
+  "delta": 23,
+  "first_seen": "2026-11-15"
+ },
+ "sindresorhus/awesome-nodejs": {
+  "stars": 67939,
+  "date": "2026-12-26",
+  "delta": 7,
+  "first_seen": "2026-11-15"
+ },
+ "Solido/awesome-flutter": {
+  "stars": 62330,
+  "date": "2026-12-26",
+  "delta": 10,
+  "first_seen": "2026-11-15"
+ },
+ "rust-unofficial/awesome-rust": {
+  "stars": 61896,
+  "date": "2026-12-26",
+  "delta": 25,
+  "first_seen": "2026-11-15"
+ },
+ "tiimgreen/github-cheat-sheet": {
+  "stars": 61200,
+  "date": "2026-12-26",
+  "delta": 17,
+  "first_seen": "2026-11-15"
+ },
+ "hesreallyhim/awesome-claude-code": {
+  "stars": 60769,
+  "date": "2026-12-26",
+  "delta": 62,
+  "first_seen": "2026-11-15"
+ },
+ "wasabeef/awesome-android-ui": {
+  "stars": 59137,
+  "date": "2026-12-26",
+  "delta": 15,
+  "first_seen": "2026-11-15"
+ },
+ "lukasz-madon/awesome-remote-job": {
+  "stars": 56664,
+  "date": "2026-12-26",
+  "delta": 31,
+  "first_seen": "2026-11-15"
+ },
+ "VoltAgent/awesome-openclaw-skills": {
+  "stars": 54457,
+  "date": "2026-12-26",
+  "delta": 21,
+  "first_seen": "2026-11-15"
+ },
+ "vsouza/awesome-ios": {
+  "stars": 54429,
+  "date": "2026-12-26",
   "delta": 8,
   "first_seen": "2026-11-15"
  },
+ "dkhamsing/open-source-ios-apps": {
+  "stars": 54077,
+  "date": "2026-12-26",
+  "delta": 14,
+  "first_seen": "2026-11-15"
+ },
+ "serhii-londar/open-source-mac-os-apps": {
+  "stars": 52541,
+  "date": "2026-12-26",
+  "delta": 18,
+  "first_seen": "2026-11-15"
+ },
+ "DovAmir/awesome-design-patterns": {
+  "stars": 50315,
+  "date": "2026-12-26",
+  "delta": 36,
+  "first_seen": "2026-11-15"
+ },
+ "akullpp/awesome-java": {
+  "stars": 49865,
+  "date": "2026-12-26",
+  "delta": 3,
+  "first_seen": "2026-11-15"
+ },
+ "brillout/awesome-react-components": {
+  "stars": 49158,
+  "date": "2026-12-26",
+  "delta": 4,
+  "first_seen": "2026-11-15"
+ },
  "dypsilon/frontend-dev-bookmarks": {
-  "stars": 48166,
-  "date": "2026-12-25",
-  "delta": 16,
+  "stars": 48179,
+  "date": "2026-12-26",
+  "delta": 13,
   "first_seen": "2026-11-15"
  }
 }
